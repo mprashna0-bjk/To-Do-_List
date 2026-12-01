@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My To-Do List</h1>
+</header>
+
+<label>Task Name</label><br>
+<input type="text" id="taskInput" placeholder="Enter Task">
+
+<br><br>
+
+<label>Select Date</label><br>
+<input type="date" id="taskDate">
+
+<br><br>
+
+<label>Select Time (Hours : Minutes)</label><br>
+<input type="time" id="taskTime">
+
+<br><br>
+
+<button onclick="addTask()">Add Task</button>
+
+<div class="container">
+
+    
+
+  
+
+    <ul id="taskList"></ul>
+
+</div>
+
+<footer>
+    <p>"Organize Your Day, Accomplish More!"</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
